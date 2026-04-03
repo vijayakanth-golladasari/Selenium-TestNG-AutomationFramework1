@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-03T21:15:06 IST" name="Suite" finished-at="2026-04-03T21:16:21 IST" duration-ms="74111">
+    <groups>
+    </groups>
+    <test started-at="2026-04-03T21:15:06 IST" name="Test" finished-at="2026-04-03T21:16:21 IST" duration-ms="74111">
+      <class name="tests.GmailTest">
+        <test-method is-config="true" signature="initTestSuite()[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:15:06 IST" name="initTestSuite" finished-at="2026-04-03T21:15:06 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initTestSuite -->
+        <test-method is-config="true" signature="initWebDriver(java.lang.String)[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:15:07 IST" name="initWebDriver" finished-at="2026-04-03T21:15:10 IST" duration-ms="2859" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initWebDriver -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:15:12 IST" name="initPageObjects" finished-at="2026-04-03T21:15:12 IST" duration-ms="61" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method signature="createGmailAccount(java.lang.String, java.lang.String)[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:15:12 IST" name="createGmailAccount" data-provider="excelData" finished-at="2026-04-03T21:15:34 IST" duration-ms="21815" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Hello]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[World]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createGmailAccount -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:15:34 IST" name="initPageObjects" finished-at="2026-04-03T21:15:34 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method signature="createGmailAccount(java.lang.String, java.lang.String)[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:15:34 IST" name="createGmailAccount" data-provider="excelData" finished-at="2026-04-03T21:15:48 IST" duration-ms="14089" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Happy]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[World]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createGmailAccount -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:15:48 IST" name="initPageObjects" finished-at="2026-04-03T21:15:48 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method signature="createGmailAccount(java.lang.String, java.lang.String)[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:15:48 IST" name="createGmailAccount" data-provider="excelData" finished-at="2026-04-03T21:16:07 IST" duration-ms="18934" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Hyderbad]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Hyd]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createGmailAccount -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:16:07 IST" name="initPageObjects" finished-at="2026-04-03T21:16:07 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method signature="createGmailAccount(java.lang.String, java.lang.String)[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:16:07 IST" name="createGmailAccount" data-provider="excelData" finished-at="2026-04-03T21:16:20 IST" duration-ms="12658" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Banaglore]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Blr]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createGmailAccount -->
+        <test-method is-config="true" signature="initPageObjects()[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:16:20 IST" name="initPageObjects" finished-at="2026-04-03T21:16:20 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPageObjects -->
+        <test-method signature="testGmailLink()[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:16:20 IST" name="testGmailLink" finished-at="2026-04-03T21:16:20 IST" depends-on-methods="tests.GmailTest.createGmailAccount" duration-ms="951" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGmailLink -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.GmailTest@61df66b6]" started-at="2026-04-03T21:16:21 IST" name="tearDown" finished-at="2026-04-03T21:16:22 IST" duration-ms="463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.GmailTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
