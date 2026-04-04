@@ -1,0 +1,30 @@
+pipeline {
+    agent any // Runs on any available Jenkins agent
+
+    stages {
+        stage('Build') {
+            steps {
+                echo "Building the application..."
+                bat "mvn clean"
+            }
+        }
+        stage('Test') {
+            steps {
+                echo "Running tests..."
+                bat "make test"
+            }
+        }
+        stage('Compile') {
+            steps {
+                echo "Compilimg the Project...."
+                bat "mvn compile"
+            }
+        }
+        stage('Deploy') {
+            steps {
+                echo 'Deploying to production...'
+                // sh './deploy.sh'
+            }
+        }
+    }
+}
