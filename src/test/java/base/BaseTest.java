@@ -21,10 +21,10 @@ public class BaseTest {
 	protected static String baseUrl;
 	protected static Capabilities capabilities;
 	protected WebDriver driver;
-
+	protected static SuiteConfiguration config;
 	@BeforeSuite
 	public void initTestSuite() throws IOException {
-		SuiteConfiguration config = new SuiteConfiguration();
+		config = new SuiteConfiguration();
 		baseUrl = config.getProperty("site.url");
 		if (config.hasProperty("grid.url") && !"".equals(config.getProperty("grid.url"))) {
 			gridHubUrl = new URL(config.getProperty("grid.url"));
@@ -33,9 +33,9 @@ public class BaseTest {
 	}
 
 	@BeforeClass
-	@Parameters({ "browser" })
-	public void initWebDriver(String browser) {
-		driver = DriverFactory.initDriver(browser);
+	@Parameters({ "browser", "os" })
+	public void initWebDriver(String browser, String os) throws IOException {
+		driver = DriverFactory.initDriver(browser, os);
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 	}
 
