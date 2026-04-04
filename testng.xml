@@ -6,7 +6,8 @@
 <listener class-name="listener.MyTestListener"/>
 </listeners>
   <test thread-count="5" parallel="methods" name="Test">
-  <parameter name="browser" value="chrome"/>
+  <parameter name="browser" value="chrome" />
+  <parameter name="os" value="windows"/>
     <classes>
       <class name="tests.GmailTest"/>
       <!--class name="tests.BrokenLinks"></!class-->
